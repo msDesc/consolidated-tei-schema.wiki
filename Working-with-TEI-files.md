@@ -24,6 +24,9 @@ You now have a copy of everything you need to get started, including the latest 
     3. Optionally, enter a description (typically a sentence or two expanding on the summary.)
     4. Click _Commit to master_.
 
+## Validating against the schema
+TODO
+
 ## Making your changes available to others and the web site
 The steps documented above only keep track of your work on your local PC. Your changes still have not been made available to anyone else. This is an extra step, which you should do as frequently as possible, to avoid making conflicting changes to the same files. But it will also make your changes available to be viewed on GitHub, and ready to be updated on the web site, so shouldn't be done if any of the commits you have made include files not ready for display to visitors.
 1. When you are ready to share your changes, click ‘Push origin’. This uploads the files you have changed to GitHub.

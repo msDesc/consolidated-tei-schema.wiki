@@ -1,4 +1,18 @@
-## Setup
-If your role on a TEI catalogue project is to update the web site when changes to the collection of TEI files have been made, you will need to install some software on your local computer, and contact us to gain access to the server on which indexing is performed.
+## Setting up the processing scripts
+This is typically something one or two people per catalogue should take on the role of performing, maybe once a week, or ad hoc, depending on your needs. The following assumes you are using Windows.
 
-TODO
+1. Set up access to the files from GitHub, see [[Working with TEI files]]. As well as the TEI manuscript descriptions, this downloads copies of the processing scripts. But the first time you will need to set a few additional things up.
+2. Go to https://git-scm.com/downloads, download and run the installer. Accept all the default options.
+3. Email ____ to ask to be granted access to the Solr server, which is where the files that the processing scripts will generate must be sent to update the web site.
+
+## Running the processing scripts
+1. Open Windows Explorer and navigate to the local copy of your catalogue's repository, wherever you chose to store it when you cloned it.
+2. Right-click on the _processing_ subfolder and select 'Git Bash here'.
+3. Enter `java -version`. If that returns an error message (or a version less than 1.6 or “Java 6”) then you will need to install/update Java on your PC.
+4. Ensure that your local copy of the TEI files is up-to-date, with any changes you have made committed and pushed out to everyone else, and anyone else's changes fetched (see above for how to do this in the GitHub desktop client, or if you just want to make a last-minute check for new changes you can enter `git pull` on the command line.
+5. Enter `./index-all-qa.sh`
+6. This will process the TEI files, generating the temporary files needed by Solr (the search engine that powers the web site) and Blacklight (the application server that provides the web site’s user interface). It does so for each index in turn (typically one index for each of the main buttons on the web site, although depending on your catalogue's needs there may be more.) These are stored in _html_ and _solr_ subfolders, however these will not appear in the GitHub desktop client and should not be edited.
+7. After generating the files for each index it will ask you if you wish to send them to server to be re-indexed. If it finds any issues with the data it will tell you, and you can view what (potentially) needs fixing. These are categorized as "warnings" (something that will cause a visible problem on the web site, such as a broken link) and "info" messages (discrepancies that might result in something being missed out, but visitors won't notice.) It is not essential that these be fixed (anything serious will be classified as an error and that will prevent reindexing.)
+8. Answering `Yes` update the web site. `No` will skip over this index, but the script will proceed to generate files for the next index. `Quit` will abandon everything. If you answer yes before your access to the Solr server has been granted, you will get a message that "Emptying Solr failed."
+10. If you are confident everything is correct, and want to update the web site without being prompted, run `./index-all-qa.sh force`. If you just want to build the files and check for issues, not update the web site, run `./index-all-qa.sh noindex`. In either case, after it has finished, you can view any problems it has found by looking at the .log files created in the _solr_ subfolder.
+11. This will update the QA site. To update the live site (if that exists yet), run `./index-all-prd.sh` instead.

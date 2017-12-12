@@ -1,3 +1,5 @@
+****** DRAFT ******
+
 This is typically something one or two people per catalogue should take on the role of performing, maybe once a week, or ad hoc, depending on your needs. The following assumes you are using Windows.
 
 ## Setting up the processing scripts

@@ -4,3 +4,7 @@ This wiki is a central location for documentation of common tasks and processes 
 
 * If you are a cataloguer needing to set yourself up to be able to edit manuscript descriptions, see [[Working with TEI files]]. 
 * If you will be responsible for updating the web site with new and modified manuscript descriptions, see  [[Processing]].
+
+Also:
+
+* [[Maintaining authority files]]

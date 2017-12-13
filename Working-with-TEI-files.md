@@ -4,7 +4,7 @@ The manuscript descriptions are encoded using a customized TEI schema and stored
 
 ## Setting up GitHub
 1. Go to https://github.com and sign up for a GitHub account.
-2. Email the username you have chosen to ____ so we can grant you the ability to modify the TEI files (you can proceed with the following steps while waiting).
+2. Send a request that the username you have chosen be able to modify TEI files for your catalogue. This might be something you send to the organizer of your catalogue, or directly to your contact at the Bodleian.
 3. Go to https://desktop.github.com, download and run the installer.
 4. Sign in to GitHub in the desktop client with the account you just created.
 5. Click the _Clone a repository_ button.

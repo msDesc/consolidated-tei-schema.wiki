@@ -16,11 +16,11 @@ You now have a copy of everything you need to get started, including the latest 
 
 ## Editing TEI manuscript descriptions
 1. Find the folder you specified as the local path when cloning.
-2. The TEI XML files are kept in a subfolder called 'collections'. You can edit them on your PC, using Oxygen, saving as you go along. 
-3. Organize the collections folder however you wish, creating subfolders as needed. You can delete and create new files. Individual TEI XML files can be named however best suits your collections, but ensure that:
-    * Underscores are used instead of spaces in filename
-    * Only keep file for each manuscript description in the _collections_ folder. Do not create backup copies or maintain two versions in two files.
-    * Each manuscript description has a unique identifier in an `xml-id` attribute on the root `TEI` element within the TEI XML file. This will be used to create the URL of the manuscript on the web site. To ensure that this is unique it might be a good idea to maintain a spreadsheet to keep track of identifiers, shared by everyone who works on your catalogue.
+2. The TEI XML files are kept in a subfolder called 'collections'. This must not be renamed or moved. 
+3. You can edit the TEI XML files, using Oxygen or another editor, saving as you go along. Organize the collections folder however you wish, creating subfolders as needed. You can delete and create new files. Individual TEI XML files can be named however best suits your collections, but ensure that:
+    * Underscores are used instead of spaces in filenames.
+    * Only keep one file for each manuscript description in the _collections_ folder. Do not create backup copies or maintain two versions in two files.
+    * Each manuscript description must be give a unique identifier in an `xml-id` attribute on the root `TEI` element within the TEI XML file. This will be used to create the URL of the manuscript on the web site. To ensure that this is unique it might be a good idea to maintain a spreadsheet to keep track of identifiers, shared by everyone who works on your catalogue.
 4. Keep the GitHub desktop client open while editing and it will keep your local copies of the files synchronised with the central repository.
 5. When you have completed a specific task (such as adding a new manuscript description, or searching and replacing to fix a misspelling across all existing ones), you should commit. This stores the state of all the files, labelled so you can easily revert back to that point in the future. To commit:
     1. Ensure all the files you want to include are selected in the _Changes_ tab, deselecting any you may have been working on for some other reason, or which aren’t ready.

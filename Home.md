@@ -2,8 +2,8 @@ This repository is a central location for the schemas and other common files use
 
 This wiki is a central location for documentation of common tasks and processes for contributors to these TEI catalogues. Which are relevant to you depends on your role:
 
-* If you are a cataloguer needing to set yourself up to be able to edit manuscript descriptions, see [[Working with TEI files]]. 
-* If you will be responsible for updating the web site with new and modified manuscript descriptions, see  [[Processing]].
+* If you are a cataloguer needing to set yourself up to be able to edit manuscript descriptions, see [[Editing TEI files]]. 
+* If you will be responsible for updating the web site with new and modified manuscript descriptions, see  [[Processing and Indexing]].
 
 Also:
 

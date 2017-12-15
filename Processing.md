@@ -3,7 +3,7 @@
 This is typically something one or two people per catalogue should take on the role of performing, maybe once a week, or ad hoc, depending on your needs. The following assumes you are using Windows.
 
 ## Setting up the processing scripts
-1. If you haven't already, clone the repository for your catalogue from GitHub, see [[Working with TEI files]]. As well as the TEI manuscript descriptions, this downloads copies of the processing scripts. But the first time you will need to set a few additional things up.
+1. If you haven't already, clone the repository for your catalogue from GitHub, see [[Editing TEI files]]. As well as the TEI manuscript descriptions, this downloads copies of the processing scripts. But the first time you will need to set a few additional things up.
 2. Go to https://git-scm.com/downloads, download and run the installer. Accept all the default options.
 3. Open a command prompt and enter `java -version`. If that returns an error message (or a version less than 1.6 or “Java 6”) then you will need to install/update Java on your PC.
 3. Arrange for access to the Solr server (which is the search engine that powers the web site.) You can proceed with the following steps while waiting, but you will get a message that "Emptying Solr failed" when you reach the point at which the web site would be updated until you access has been granted.

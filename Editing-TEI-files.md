@@ -2,6 +2,8 @@
 
 The manuscript descriptions are encoded using a customized TEI schema and stored in repositories (one for each catalogue) on GitHub hosting service.
 
+
+
 ## Setting up GitHub
 1. Go to https://github.com and sign up for a GitHub account.
 2. Send a request that the username you have chosen be able to modify TEI files for your catalogue. This might be something you send to the organizer of your catalogue, or directly to your contact at the Bodleian.
@@ -13,6 +15,8 @@ The manuscript descriptions are encoded using a customized TEI schema and stored
 8. Click _Clone_.
 
 You now have a copy of everything you need to get started, including the latest versions of all the TEI files.
+
+
 
 ## Editing TEI manuscript descriptions
 1. Find the folder you specified as the local path when cloning.
@@ -28,6 +32,8 @@ You now have a copy of everything you need to get started, including the latest 
     3. Optionally, enter a description (typically a sentence or two expanding on the summary.)
     4. Click _Commit to master_.
 
+
+
 ## Validating against the schema
 TODO
 
@@ -37,7 +43,9 @@ The steps documented above only keep track of your work on your local PC. Your c
 2. This uploads the files you have changed to GitHub. Most of the time, this will simply report back that it has succeeded. But, if someone else has been editing some of the same files, you may be told there is a conflict, see below.
 3. Pushing also updates the central repository's history log with the commits you have made, and the summary messages you attached to them. Therefore it is not necessary to inform the person who is responsible for updating the web site (although, if you have fixed something important, you can email them directly to ask them to [[run the processing scripts|Processing and Indexing]] to update the web site immediately.)
 
-## Resolving Conflicts
+
+
+## Resolving conflicts
 If you ever edit the same TEI XML file at roughly the same time another person, you may experience what are called "conflicts". This will happen either if you click the _Pull origin_ button to get other people changes, or when you push yours to make them available.
 1. The GitHub desktop client error message will display an error, telling you either to "commit your changes or stash them before you merge" or "resolve the conflicts and commit the changes". The former is if you haven't committed your changes yet, so do so now then click the _Pull origin_ button again.
 2. It will attempt to merge the two sets of changes, but the result is likely to not be valid according to the schema.

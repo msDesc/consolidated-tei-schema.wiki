@@ -1,3 +1,5 @@
+The following instructions allow a cataloguer to preview how a TEI document they are working on, which has been written to validate to the schema in this repository, would appear on a web site like [www.fihrist.org.uk](https://www.fihrist.org.uk) or [medieval.bodleian.ox.ac.uk](https://medieval.bodleian.ox.ac.uk). It will lack customisations added for each catalogue and CSS styling like fonts and indenting. It may be very different from how it will appear on another web site, if your project is using the schema, but not the Blacklight-based front end developed by [BDLSS](https://www.bodleian.ox.ac.uk/bdlss).
+
 1. Run Oxygen XML editor (the full version). These instructions should work with version 19 or higher, possibly some earlier versions.
 2. If you haven't already, go to **Project > New Project** and create a project. The transformation scenario created in the next steps will be associated with that project.
 3. Open a TEI document you wish to work on and/or preview.
